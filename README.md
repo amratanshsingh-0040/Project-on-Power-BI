@@ -55,6 +55,7 @@ To monitor and analyze air pollution levels in smart cities and support **SDG-11
 * Use filters to explore data
 ---
 
-7.  Authors
+7.  Author
+  
 * Amratansh Singh
 
