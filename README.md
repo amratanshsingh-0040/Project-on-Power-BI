@@ -56,7 +56,5 @@ To monitor and analyze air pollution levels in smart cities and support **SDG-11
 ---
 
 7.  Authors
+* Amratansh Singh
 
-  * Shrushti Mohate
-  * Pranali Gayke
-  * Jahnvi Gawali
